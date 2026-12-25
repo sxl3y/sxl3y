@@ -14,11 +14,12 @@
 
 ## **⚡ Recent Activity**
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [sxl3y/sxl3y](https://github.com/sxl3y/sxl3y)<br>
-2. 🔱 Forked [sxl3y/Offensive-Security-AI-Models](https://github.com/sxl3y/Offensive-Security-AI-Models) from [JoasASantos/Offensive-Security-AI-Models](https://github.com/JoasASantos/Offensive-Security-AI-Models)<br>
+1. 🔱 Forked [sxl3y/train-llm-from-scratch](https://github.com/sxl3y/train-llm-from-scratch) from [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch)<br>
+2. ⬆️ Pushed undefined commit(s) to [sxl3y/sxl3y](https://github.com/sxl3y/sxl3y)<br>
+3. 🔱 Forked [sxl3y/Offensive-Security-AI-Models](https://github.com/sxl3y/Offensive-Security-AI-Models) from [JoasASantos/Offensive-Security-AI-Models](https://github.com/JoasASantos/Offensive-Security-AI-Models)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 24th, 2026, 4:58:45 AM
+Last Updated: Friday, December 25th, 2026, 4:46:05 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!---
